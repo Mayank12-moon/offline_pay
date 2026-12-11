@@ -31,7 +31,7 @@ one campus Wi-Fi.
 | Scale and Operations | Server | See "Scale" below. |
 | Interoperability | Not built | Future: UPI and bank APIs. The bank here is simulated. We say this plainly. |
 
-## Run it (Windows, Command Prompt)
+## Run it
 Server:
 
     cd /d D:\offline_pay\server
@@ -51,7 +51,7 @@ a few seconds of work for this server. These are rough numbers from one machine,
 Running cost for the pilot: Rs 0 (college PC or a free-tier VM). Rollout idea: one canteen,
 then one campus, then one nearby market, with a person reviewing held payments daily.
 
-## Known limits (please read)
+## Known limits
 - Bank, UPI and KYC are fake. Interoperability with real systems is not built.
 - The app code for Hindi, Odia, voice, assisted mode and the new screens was written without being
   compiled by the author's tools. It must be built and tested on a real phone. Error messages that
