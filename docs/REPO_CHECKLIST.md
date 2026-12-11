@@ -1,0 +1,12 @@
+# Public repo checklist (do before you make the GitHub repo public)
+- [ ] `.gitignore` is present and keeps out: *.db, *.key, *.pem, backups/, feedback.csv, build/, .dart_tool/
+- [ ] Run `git status` and read every file name that will be committed
+- [ ] No private keys, seed phrases, API keys, passwords or real phone numbers anywhere (search: `grep -ri "secret\|private\|password" .`)
+- [ ] Admin key is read from OFFLINE_PAY_ADMIN_KEY, not written in code (default "admin" is for local demo only)
+- [ ] README says: simulation, synthetic data, no real money, what is NOT built (Interoperability, real UPI/SMS)
+- [ ] README has run steps that work from a clean folder (server, then app)
+- [ ] Model limits are written down (trained on synthetic data; about 9 false alarms per 1000 normal payments; not real-world evidence)
+- [ ] Demo video (3 min max) is linked: one journey + one failure path
+- [ ] Tests pass: `python -m unittest test_bharat test_server` and `flutter test`
+- [ ] Translations marked "needs native review"
+- [ ] Repo is public and opens in a private browser window

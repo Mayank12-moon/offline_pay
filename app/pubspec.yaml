@@ -1,0 +1,26 @@
+name: offline_pay
+description: Offline Pay - offline QR payments with human-checked AI fraud triage (prototype, simulated bank).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  cryptography: ^2.9.0
+  flutter:
+    sdk: flutter
+  flutter_secure_storage: ^11.2.0
+  flutter_tts: ^4.2.5
+  mobile_scanner: ^7.5.0
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.5.6
+  # setup_windows.bat adds these with "flutter pub add", so versions match your Flutter:
+  #   cryptography, mobile_scanner, qr_flutter, shared_preferences, flutter_tts
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

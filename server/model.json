@@ -1,0 +1,31 @@
+{
+  "version": "synthetic-lr-1",
+  "features": [
+    "amount_ratio",
+    "day_ratio",
+    "total_ratio",
+    "round_amount",
+    "near_cap",
+    "new_wallet",
+    "burst",
+    "many_shops"
+  ],
+  "weights": [
+    2.3588,
+    2.4813,
+    2.2633,
+    3.0257,
+    1.7515,
+    1.0307,
+    1.9265,
+    2.3999
+  ],
+  "bias": -6.8828,
+  "review_at": 0.35,
+  "high_at": 0.75,
+  "metrics": {
+    "synthetic_test_recall": 0.9930651872399445,
+    "synthetic_test_false_alarm": 0.008775778850372971,
+    "note": "Measured on SYNTHETIC data only. Not evidence for real-world accuracy."
+  }
+}
