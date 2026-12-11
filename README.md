@@ -1,4 +1,4 @@
-# Offline Pay
+# Jhatpat Pay
 
 **A QR payment wallet that works with no network, for small vendors and first-time digital payers.**
 Shops verify payments offline and settle later. A small, explainable AI model can only *hold* a risky
